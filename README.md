@@ -10,6 +10,10 @@
 > **Note**: for study/personal use only, not intended for sale.
 > **No affiliation**: This project is independent and not endorsed by LuxpowerTek. LuxpowerTek, and EG4 are trademarks of their respective owners. This project is not affiliated with, sponsored by, or endorsed by these companies.
 
+> [!IMPORTANT]
+> **OpenLux is ESP32 firmware, not a Home Assistant integration**: it cannot be added from HACS or from Home Assistant's "Add from a GitHub link" dialog.
+> Flash it to an ESP32 first (see [Quick Start](#-quick-start)), then install the separate [LuxPower Modbus Integration](https://github.com/ant0nkr/luxpower-ha-integration) in Home Assistant (see [Home Assistant Integration](#-home-assistant-integration)).
+
 ---
 
 ## 🎯 Overview
